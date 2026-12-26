@@ -1,0 +1,12 @@
+/build/
+/out/
+/.vs/
+/.vscode/
+*.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+*.zip
+*.user
+Thumbs.db

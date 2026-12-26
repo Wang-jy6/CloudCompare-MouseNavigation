@@ -1,0 +1,7 @@
+{
+    "type": "Standard",
+    "name": "Mouse Navigation",
+    "description": "在三维浏览视图中，左键拖动平移，按住中键拖动旋转，滚轮缩放。保留原有单击、双击和组合键。",
+    "authors": [{"name": "Local customization"}],
+    "references": [{"text": "CloudCompare 2.14.0", "url": "https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.0"}]
+}
